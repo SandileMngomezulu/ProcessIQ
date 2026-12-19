@@ -1,0 +1,444 @@
+alarm_id,timestamp,machine_id,batch_id,alarm_code,alarm_description,severity,acknowledged
+AL-000001,2026-01-01 02:59:06,BLISTER-01,BATCH-0001,ALM_701,Guard door acknowledgement,Information,True
+AL-000002,2026-01-01 09:57:26,BLISTER-01,BATCH-0002,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000003,2026-01-01 13:15:35,BLISTER-01,BATCH-0003,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000004,2026-01-01 14:07:52,BLISTER-01,BATCH-0003,ALM_501,Registration sensor fault,Warning,True
+AL-000005,2026-01-01 14:11:41,BLISTER-01,BATCH-0003,ALM_501,Registration sensor fault,Warning,True
+AL-000006,2026-01-01 14:16:04,BLISTER-01,BATCH-0003,ALM_501,Registration sensor fault,Warning,True
+AL-000007,2026-01-01 14:18:57,BLISTER-01,BATCH-0003,ALM_501,Registration sensor fault,Warning,True
+AL-000008,2026-01-01 14:20:09,BLISTER-01,BATCH-0003,ALM_501,Registration sensor fault,Critical,True
+AL-000009,2026-01-01 14:50:08,BLISTER-01,BATCH-0003,ALM_301,Compressed-air pressure low,Warning,True
+AL-000010,2026-01-01 14:54:55,BLISTER-01,BATCH-0003,ALM_301,Compressed-air pressure low,Warning,True
+AL-000011,2026-01-01 14:59:25,BLISTER-01,BATCH-0003,ALM_301,Compressed-air pressure low,Warning,True
+AL-000012,2026-01-01 15:02:32,BLISTER-01,BATCH-0003,ALM_301,Compressed-air pressure low,Warning,True
+AL-000013,2026-01-01 15:05:07,BLISTER-01,BATCH-0003,ALM_301,Compressed-air pressure low,Critical,True
+AL-000014,2026-01-01 18:13:13,BLISTER-01,BATCH-0004,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000015,2026-01-01 22:30:57,BLISTER-01,BATCH-0005,ALM_501,Registration sensor fault,Warning,True
+AL-000016,2026-01-01 22:34:03,BLISTER-01,BATCH-0005,ALM_501,Registration sensor fault,Warning,True
+AL-000017,2026-01-01 22:35:05,BLISTER-01,BATCH-0005,ALM_501,Registration sensor fault,Warning,True
+AL-000018,2026-01-01 22:39:22,BLISTER-01,BATCH-0005,ALM_501,Registration sensor fault,Critical,True
+AL-000019,2026-01-02 00:15:27,BLISTER-01,BATCH-0005,ALM_201,Product feeding interruption,Warning,True
+AL-000020,2026-01-02 00:21:46,BLISTER-01,BATCH-0005,ALM_201,Product feeding interruption,Critical,True
+AL-000021,2026-01-02 03:23:32,BLISTER-01,BATCH-0005,ALM_701,Guard door acknowledgement,Information,True
+AL-000022,2026-01-02 04:26:13,BLISTER-01,BATCH-0006,ALM_703,Low material level warning,Warning,True
+AL-000023,2026-01-02 11:09:13,BLISTER-01,BATCH-0007,ALM_501,Registration sensor fault,Warning,True
+AL-000024,2026-01-02 11:16:49,BLISTER-01,BATCH-0007,ALM_501,Registration sensor fault,Warning,True
+AL-000025,2026-01-02 11:19:42,BLISTER-01,BATCH-0007,ALM_501,Registration sensor fault,Warning,True
+AL-000026,2026-01-02 11:22:12,BLISTER-01,BATCH-0007,ALM_501,Registration sensor fault,Critical,True
+AL-000027,2026-01-02 19:44:06,BLISTER-01,BATCH-0008,ALM_701,Guard door acknowledgement,Information,False
+AL-000028,2026-01-02 22:35:54,BLISTER-01,BATCH-0009,ALM_701,Guard door acknowledgement,Information,True
+AL-000029,2026-01-03 02:40:57,BLISTER-01,BATCH-0010,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000030,2026-01-03 05:22:30,BLISTER-01,BATCH-0010,ALM_201,Product feeding interruption,Warning,True
+AL-000031,2026-01-03 05:23:50,BLISTER-01,BATCH-0010,ALM_201,Product feeding interruption,Warning,True
+AL-000032,2026-01-03 05:30:01,BLISTER-01,BATCH-0010,ALM_201,Product feeding interruption,Warning,False
+AL-000033,2026-01-03 05:32:43,BLISTER-01,BATCH-0010,ALM_201,Product feeding interruption,Critical,True
+AL-000034,2026-01-03 10:34:07,BLISTER-01,BATCH-0011,ALM_102,Sealing temperature deviation,Warning,True
+AL-000035,2026-01-03 10:36:56,BLISTER-01,BATCH-0011,ALM_102,Sealing temperature deviation,Warning,True
+AL-000036,2026-01-03 10:44:11,BLISTER-01,BATCH-0011,ALM_102,Sealing temperature deviation,Warning,True
+AL-000037,2026-01-03 10:48:36,BLISTER-01,BATCH-0011,ALM_102,Sealing temperature deviation,Critical,True
+AL-000038,2026-01-03 16:18:14,BLISTER-01,BATCH-0012,ALM_201,Product feeding interruption,Warning,True
+AL-000039,2026-01-03 16:19:46,BLISTER-01,BATCH-0012,ALM_201,Product feeding interruption,Warning,True
+AL-000040,2026-01-03 16:30:02,BLISTER-01,BATCH-0012,ALM_201,Product feeding interruption,Critical,True
+AL-000041,2026-01-03 17:53:46,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Warning,True
+AL-000042,2026-01-03 17:54:38,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Warning,True
+AL-000043,2026-01-03 17:55:21,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Warning,True
+AL-000044,2026-01-03 17:58:48,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Warning,True
+AL-000045,2026-01-03 18:03:20,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Warning,False
+AL-000046,2026-01-03 18:05:03,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Warning,True
+AL-000047,2026-01-03 18:07:06,BLISTER-01,BATCH-0012,ALM_401,Packaging material feed jam,Critical,False
+AL-000048,2026-01-04 00:59:58,BLISTER-01,BATCH-0014,ALM_601,Drive motor overload,Warning,True
+AL-000049,2026-01-04 01:06:28,BLISTER-01,BATCH-0014,ALM_601,Drive motor overload,Warning,True
+AL-000050,2026-01-04 01:08:36,BLISTER-01,BATCH-0014,ALM_601,Drive motor overload,Critical,True
+AL-000051,2026-01-04 09:10:44,BLISTER-01,BATCH-0015,ALM_703,Low material level warning,Warning,True
+AL-000052,2026-01-04 09:51:31,BLISTER-01,BATCH-0015,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000053,2026-01-04 12:59:16,BLISTER-01,BATCH-0016,ALM_102,Sealing temperature deviation,Warning,True
+AL-000054,2026-01-04 13:01:12,BLISTER-01,BATCH-0016,ALM_102,Sealing temperature deviation,Warning,True
+AL-000055,2026-01-04 13:09:13,BLISTER-01,BATCH-0016,ALM_102,Sealing temperature deviation,Warning,True
+AL-000056,2026-01-04 13:12:13,BLISTER-01,BATCH-0016,ALM_102,Sealing temperature deviation,Critical,False
+AL-000057,2026-01-04 15:16:12,BLISTER-01,BATCH-0016,ALM_301,Compressed-air pressure low,Warning,True
+AL-000058,2026-01-04 15:26:14,BLISTER-01,BATCH-0016,ALM_301,Compressed-air pressure low,Critical,True
+AL-000059,2026-01-04 17:18:56,BLISTER-01,BATCH-0017,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000060,2026-01-05 06:03:42,BLISTER-01,BATCH-0019,ALM_102,Sealing temperature deviation,Warning,True
+AL-000061,2026-01-05 06:07:20,BLISTER-01,BATCH-0019,ALM_102,Sealing temperature deviation,Warning,True
+AL-000062,2026-01-05 06:08:43,BLISTER-01,BATCH-0019,ALM_102,Sealing temperature deviation,Warning,True
+AL-000063,2026-01-05 06:15:58,BLISTER-01,BATCH-0019,ALM_102,Sealing temperature deviation,Critical,True
+AL-000064,2026-01-05 07:45:15,BLISTER-01,BATCH-0019,ALM_601,Drive motor overload,Warning,True
+AL-000065,2026-01-05 07:49:15,BLISTER-01,BATCH-0019,ALM_601,Drive motor overload,Warning,True
+AL-000066,2026-01-05 07:52:01,BLISTER-01,BATCH-0019,ALM_601,Drive motor overload,Warning,True
+AL-000067,2026-01-05 07:53:00,BLISTER-01,BATCH-0019,ALM_601,Drive motor overload,Warning,True
+AL-000068,2026-01-05 07:56:00,BLISTER-01,BATCH-0019,ALM_601,Drive motor overload,Critical,True
+AL-000069,2026-01-05 16:18:27,BLISTER-01,BATCH-0021,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000070,2026-01-05 18:12:06,BLISTER-01,BATCH-0021,ALM_102,Sealing temperature deviation,Warning,True
+AL-000071,2026-01-05 18:18:51,BLISTER-01,BATCH-0021,ALM_102,Sealing temperature deviation,Warning,True
+AL-000072,2026-01-05 18:20:47,BLISTER-01,BATCH-0021,ALM_102,Sealing temperature deviation,Critical,True
+AL-000073,2026-01-05 19:24:16,BLISTER-01,BATCH-0021,ALM_703,Low material level warning,Warning,True
+AL-000074,2026-01-05 21:46:09,BLISTER-01,BATCH-0022,ALM_701,Guard door acknowledgement,Information,True
+AL-000075,2026-01-06 06:52:25,BLISTER-01,BATCH-0023,ALM_703,Low material level warning,Warning,True
+AL-000076,2026-01-06 09:46:09,BLISTER-01,BATCH-0024,ALM_301,Compressed-air pressure low,Warning,True
+AL-000077,2026-01-06 09:50:28,BLISTER-01,BATCH-0024,ALM_301,Compressed-air pressure low,Critical,True
+AL-000078,2026-01-06 10:41:16,BLISTER-01,BATCH-0024,ALM_201,Product feeding interruption,Warning,True
+AL-000079,2026-01-06 10:51:17,BLISTER-01,BATCH-0024,ALM_201,Product feeding interruption,Critical,True
+AL-000080,2026-01-06 13:23:19,BLISTER-01,BATCH-0025,ALM_703,Low material level warning,Warning,True
+AL-000081,2026-01-06 15:21:37,BLISTER-01,BATCH-0025,ALM_701,Guard door acknowledgement,Information,True
+AL-000082,2026-01-07 04:22:37,BLISTER-01,BATCH-0027,ALM_501,Registration sensor fault,Critical,True
+AL-000083,2026-01-07 07:33:56,BLISTER-01,BATCH-0028,ALM_701,Guard door acknowledgement,Information,False
+AL-000084,2026-01-07 12:56:58,BLISTER-01,BATCH-0029,ALM_703,Low material level warning,Warning,True
+AL-000085,2026-01-07 14:02:26,BLISTER-01,BATCH-0029,ALM_102,Sealing temperature deviation,Warning,True
+AL-000086,2026-01-07 14:13:14,BLISTER-01,BATCH-0029,ALM_102,Sealing temperature deviation,Critical,True
+AL-000087,2026-01-07 16:56:49,BLISTER-01,BATCH-0029,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000088,2026-01-07 17:17:16,BLISTER-01,BATCH-0030,ALM_703,Low material level warning,Warning,True
+AL-000089,2026-01-07 22:32:10,BLISTER-01,BATCH-0031,ALM_701,Guard door acknowledgement,Information,True
+AL-000090,2026-01-08 00:41:42,BLISTER-01,BATCH-0031,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000091,2026-01-08 03:03:38,BLISTER-01,BATCH-0031,ALM_701,Guard door acknowledgement,Information,True
+AL-000092,2026-01-08 05:39:35,BLISTER-01,BATCH-0032,ALM_701,Guard door acknowledgement,Information,True
+AL-000093,2026-01-08 09:34:12,BLISTER-01,BATCH-0032,ALM_301,Compressed-air pressure low,Warning,True
+AL-000094,2026-01-08 09:35:23,BLISTER-01,BATCH-0032,ALM_301,Compressed-air pressure low,Warning,True
+AL-000095,2026-01-08 09:39:57,BLISTER-01,BATCH-0033,ALM_301,Compressed-air pressure low,Warning,True
+AL-000096,2026-01-08 09:40:53,BLISTER-01,BATCH-0033,ALM_301,Compressed-air pressure low,Warning,True
+AL-000097,2026-01-08 09:42:40,BLISTER-01,BATCH-0033,ALM_301,Compressed-air pressure low,Warning,True
+AL-000098,2026-01-08 09:43:47,BLISTER-01,BATCH-0033,ALM_301,Compressed-air pressure low,Warning,True
+AL-000099,2026-01-08 09:49:36,BLISTER-01,BATCH-0033,ALM_301,Compressed-air pressure low,Critical,True
+AL-000100,2026-01-08 13:01:35,BLISTER-01,BATCH-0033,ALM_201,Product feeding interruption,Warning,True
+AL-000101,2026-01-08 13:03:17,BLISTER-01,BATCH-0033,ALM_201,Product feeding interruption,Warning,True
+AL-000102,2026-01-08 13:06:23,BLISTER-01,BATCH-0033,ALM_201,Product feeding interruption,Warning,True
+AL-000103,2026-01-08 13:11:43,BLISTER-01,BATCH-0033,ALM_201,Product feeding interruption,Warning,True
+AL-000104,2026-01-08 13:12:44,BLISTER-01,BATCH-0033,ALM_201,Product feeding interruption,Critical,True
+AL-000105,2026-01-08 16:43:26,BLISTER-01,BATCH-0034,ALM_201,Product feeding interruption,Warning,True
+AL-000106,2026-01-08 16:49:17,BLISTER-01,BATCH-0034,ALM_201,Product feeding interruption,Warning,True
+AL-000107,2026-01-08 16:51:22,BLISTER-01,BATCH-0034,ALM_201,Product feeding interruption,Warning,True
+AL-000108,2026-01-08 16:58:21,BLISTER-01,BATCH-0034,ALM_201,Product feeding interruption,Critical,True
+AL-000109,2026-01-08 20:25:06,BLISTER-01,BATCH-0034,ALM_401,Packaging material feed jam,Warning,True
+AL-000110,2026-01-08 20:26:53,BLISTER-01,BATCH-0034,ALM_401,Packaging material feed jam,Warning,True
+AL-000111,2026-01-08 20:28:45,BLISTER-01,BATCH-0034,ALM_401,Packaging material feed jam,Warning,True
+AL-000112,2026-01-08 20:29:11,BLISTER-01,BATCH-0034,ALM_401,Packaging material feed jam,Warning,True
+AL-000113,2026-01-08 20:35:45,BLISTER-01,BATCH-0034,ALM_401,Packaging material feed jam,Critical,True
+AL-000114,2026-01-09 08:51:13,BLISTER-01,BATCH-0037,ALM_301,Compressed-air pressure low,Warning,True
+AL-000115,2026-01-09 08:55:36,BLISTER-01,BATCH-0037,ALM_301,Compressed-air pressure low,Warning,True
+AL-000116,2026-01-09 08:58:20,BLISTER-01,BATCH-0037,ALM_301,Compressed-air pressure low,Critical,True
+AL-000117,2026-01-09 10:10:46,BLISTER-01,BATCH-0037,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000118,2026-01-09 17:15:06,BLISTER-01,BATCH-0038,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000119,2026-01-09 23:39:12,BLISTER-01,BATCH-0039,ALM_102,Sealing temperature deviation,Warning,True
+AL-000120,2026-01-09 23:46:55,BLISTER-01,BATCH-0039,ALM_102,Sealing temperature deviation,Warning,True
+AL-000121,2026-01-09 23:48:50,BLISTER-01,BATCH-0039,ALM_102,Sealing temperature deviation,Warning,True
+AL-000122,2026-01-09 23:51:01,BLISTER-01,BATCH-0039,ALM_102,Sealing temperature deviation,Warning,True
+AL-000123,2026-01-09 23:54:22,BLISTER-01,BATCH-0039,ALM_102,Sealing temperature deviation,Critical,True
+AL-000124,2026-01-10 09:25:39,BLISTER-01,BATCH-0041,ALM_701,Guard door acknowledgement,Information,True
+AL-000125,2026-01-10 12:21:52,BLISTER-01,BATCH-0042,ALM_102,Sealing temperature deviation,Warning,True
+AL-000126,2026-01-10 12:26:27,BLISTER-01,BATCH-0042,ALM_102,Sealing temperature deviation,Warning,True
+AL-000127,2026-01-10 12:31:44,BLISTER-01,BATCH-0042,ALM_102,Sealing temperature deviation,Warning,True
+AL-000128,2026-01-10 12:36:20,BLISTER-01,BATCH-0042,ALM_102,Sealing temperature deviation,Critical,True
+AL-000129,2026-01-11 01:00:32,BLISTER-01,BATCH-0044,ALM_102,Sealing temperature deviation,Warning,True
+AL-000130,2026-01-11 01:02:18,BLISTER-01,BATCH-0044,ALM_102,Sealing temperature deviation,Warning,True
+AL-000131,2026-01-11 01:08:40,BLISTER-01,BATCH-0044,ALM_102,Sealing temperature deviation,Warning,True
+AL-000132,2026-01-11 01:11:51,BLISTER-01,BATCH-0044,ALM_102,Sealing temperature deviation,Critical,True
+AL-000133,2026-01-11 13:21:57,BLISTER-01,BATCH-0046,ALM_703,Low material level warning,Warning,True
+AL-000134,2026-01-11 14:45:43,BLISTER-01,BATCH-0046,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000135,2026-01-11 14:51:13,BLISTER-01,BATCH-0046,ALM_301,Compressed-air pressure low,Warning,True
+AL-000136,2026-01-11 14:55:26,BLISTER-01,BATCH-0046,ALM_301,Compressed-air pressure low,Warning,True
+AL-000137,2026-01-11 14:58:44,BLISTER-01,BATCH-0046,ALM_301,Compressed-air pressure low,Warning,True
+AL-000138,2026-01-11 15:00:36,BLISTER-01,BATCH-0046,ALM_301,Compressed-air pressure low,Warning,True
+AL-000139,2026-01-11 15:03:33,BLISTER-01,BATCH-0046,ALM_301,Compressed-air pressure low,Warning,False
+AL-000140,2026-01-11 15:06:10,BLISTER-01,BATCH-0046,ALM_301,Compressed-air pressure low,Critical,True
+AL-000141,2026-01-11 22:38:02,BLISTER-01,BATCH-0048,ALM_501,Registration sensor fault,Warning,True
+AL-000142,2026-01-11 22:48:45,BLISTER-01,BATCH-0048,ALM_501,Registration sensor fault,Warning,False
+AL-000143,2026-01-11 22:53:59,BLISTER-01,BATCH-0048,ALM_501,Registration sensor fault,Critical,True
+AL-000144,2026-01-12 12:44:17,BLISTER-01,BATCH-0050,ALM_301,Compressed-air pressure low,Warning,True
+AL-000145,2026-01-12 12:45:45,BLISTER-01,BATCH-0050,ALM_301,Compressed-air pressure low,Warning,False
+AL-000146,2026-01-12 12:46:36,BLISTER-01,BATCH-0050,ALM_301,Compressed-air pressure low,Warning,True
+AL-000147,2026-01-12 12:58:29,BLISTER-01,BATCH-0050,ALM_301,Compressed-air pressure low,Critical,True
+AL-000148,2026-01-12 21:38:54,BLISTER-01,BATCH-0052,ALM_102,Sealing temperature deviation,Warning,True
+AL-000149,2026-01-12 21:41:59,BLISTER-01,BATCH-0052,ALM_102,Sealing temperature deviation,Warning,True
+AL-000150,2026-01-12 21:42:21,BLISTER-01,BATCH-0052,ALM_102,Sealing temperature deviation,Warning,True
+AL-000151,2026-01-12 21:45:04,BLISTER-01,BATCH-0052,ALM_102,Sealing temperature deviation,Warning,True
+AL-000152,2026-01-12 21:46:19,BLISTER-01,BATCH-0052,ALM_102,Sealing temperature deviation,Warning,True
+AL-000153,2026-01-12 21:49:25,BLISTER-01,BATCH-0052,ALM_102,Sealing temperature deviation,Critical,True
+AL-000154,2026-01-13 01:41:42,BLISTER-01,BATCH-0053,ALM_301,Compressed-air pressure low,Warning,True
+AL-000155,2026-01-13 01:51:21,BLISTER-01,BATCH-0053,ALM_301,Compressed-air pressure low,Critical,True
+AL-000156,2026-01-13 02:44:07,BLISTER-01,BATCH-0053,ALM_201,Product feeding interruption,Warning,True
+AL-000157,2026-01-13 02:46:06,BLISTER-01,BATCH-0053,ALM_201,Product feeding interruption,Warning,True
+AL-000158,2026-01-13 02:54:17,BLISTER-01,BATCH-0053,ALM_201,Product feeding interruption,Warning,True
+AL-000159,2026-01-13 02:59:01,BLISTER-01,BATCH-0053,ALM_201,Product feeding interruption,Critical,True
+AL-000160,2026-01-13 03:44:05,BLISTER-01,BATCH-0053,ALM_501,Registration sensor fault,Warning,True
+AL-000161,2026-01-13 03:46:46,BLISTER-01,BATCH-0053,ALM_501,Registration sensor fault,Warning,True
+AL-000162,2026-01-13 03:51:59,BLISTER-01,BATCH-0053,ALM_501,Registration sensor fault,Warning,True
+AL-000163,2026-01-13 03:54:41,BLISTER-01,BATCH-0053,ALM_501,Registration sensor fault,Warning,True
+AL-000164,2026-01-13 03:58:55,BLISTER-01,BATCH-0053,ALM_501,Registration sensor fault,Critical,True
+AL-000165,2026-01-13 09:10:02,BLISTER-01,BATCH-0054,ALM_301,Compressed-air pressure low,Warning,True
+AL-000166,2026-01-13 09:15:50,BLISTER-01,BATCH-0054,ALM_301,Compressed-air pressure low,Warning,True
+AL-000167,2026-01-13 09:16:07,BLISTER-01,BATCH-0054,ALM_301,Compressed-air pressure low,Warning,True
+AL-000168,2026-01-13 09:19:55,BLISTER-01,BATCH-0054,ALM_301,Compressed-air pressure low,Warning,True
+AL-000169,2026-01-13 09:21:26,BLISTER-01,BATCH-0054,ALM_301,Compressed-air pressure low,Warning,True
+AL-000170,2026-01-13 09:22:44,BLISTER-01,BATCH-0054,ALM_301,Compressed-air pressure low,Critical,True
+AL-000171,2026-01-13 10:01:30,BLISTER-01,BATCH-0054,ALM_401,Packaging material feed jam,Warning,True
+AL-000172,2026-01-13 10:03:30,BLISTER-01,BATCH-0054,ALM_401,Packaging material feed jam,Warning,True
+AL-000173,2026-01-13 10:06:59,BLISTER-01,BATCH-0054,ALM_401,Packaging material feed jam,Warning,True
+AL-000174,2026-01-13 10:07:25,BLISTER-01,BATCH-0054,ALM_401,Packaging material feed jam,Warning,True
+AL-000175,2026-01-13 10:11:26,BLISTER-01,BATCH-0054,ALM_401,Packaging material feed jam,Warning,True
+AL-000176,2026-01-13 10:14:17,BLISTER-01,BATCH-0054,ALM_401,Packaging material feed jam,Critical,True
+AL-000177,2026-01-13 11:37:33,BLISTER-01,BATCH-0054,ALM_703,Low material level warning,Warning,True
+AL-000178,2026-01-13 20:24:19,BLISTER-01,BATCH-0056,ALM_701,Guard door acknowledgement,Information,True
+AL-000179,2026-01-13 22:38:42,BLISTER-01,BATCH-0056,ALM_201,Product feeding interruption,Warning,True
+AL-000180,2026-01-13 22:44:44,BLISTER-01,BATCH-0056,ALM_201,Product feeding interruption,Warning,True
+AL-000181,2026-01-13 22:46:01,BLISTER-01,BATCH-0056,ALM_201,Product feeding interruption,Warning,True
+AL-000182,2026-01-13 22:48:03,BLISTER-01,BATCH-0057,ALM_201,Product feeding interruption,Warning,True
+AL-000183,2026-01-13 22:49:11,BLISTER-01,BATCH-0057,ALM_201,Product feeding interruption,Critical,True
+AL-000184,2026-01-14 06:24:37,BLISTER-01,BATCH-0058,ALM_102,Sealing temperature deviation,Warning,True
+AL-000185,2026-01-14 06:32:15,BLISTER-01,BATCH-0058,ALM_102,Sealing temperature deviation,Warning,True
+AL-000186,2026-01-14 06:34:41,BLISTER-01,BATCH-0058,ALM_102,Sealing temperature deviation,Warning,True
+AL-000187,2026-01-14 06:37:41,BLISTER-01,BATCH-0058,ALM_102,Sealing temperature deviation,Critical,True
+AL-000188,2026-01-14 07:09:24,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Warning,True
+AL-000189,2026-01-14 07:11:26,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Warning,True
+AL-000190,2026-01-14 07:13:53,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Warning,True
+AL-000191,2026-01-14 07:14:19,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Warning,True
+AL-000192,2026-01-14 07:16:23,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Warning,True
+AL-000193,2026-01-14 07:17:23,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Warning,True
+AL-000194,2026-01-14 07:22:37,BLISTER-01,BATCH-0058,ALM_301,Compressed-air pressure low,Critical,True
+AL-000195,2026-01-14 09:49:43,BLISTER-01,BATCH-0058,ALM_703,Low material level warning,Warning,True
+AL-000196,2026-01-14 16:49:06,BLISTER-01,BATCH-0060,ALM_703,Low material level warning,Warning,True
+AL-000197,2026-01-14 19:19:10,BLISTER-01,BATCH-0060,ALM_301,Compressed-air pressure low,Warning,True
+AL-000198,2026-01-14 19:20:29,BLISTER-01,BATCH-0060,ALM_301,Compressed-air pressure low,Warning,True
+AL-000199,2026-01-14 19:21:45,BLISTER-01,BATCH-0060,ALM_301,Compressed-air pressure low,Warning,True
+AL-000200,2026-01-14 19:22:21,BLISTER-01,BATCH-0060,ALM_301,Compressed-air pressure low,Warning,True
+AL-000201,2026-01-14 19:30:34,BLISTER-01,BATCH-0060,ALM_301,Compressed-air pressure low,Warning,True
+AL-000202,2026-01-14 19:33:13,BLISTER-01,BATCH-0060,ALM_301,Compressed-air pressure low,Critical,True
+AL-000203,2026-01-15 13:03:01,BLISTER-01,BATCH-0063,ALM_301,Compressed-air pressure low,Warning,True
+AL-000204,2026-01-15 13:12:59,BLISTER-01,BATCH-0063,ALM_301,Compressed-air pressure low,Warning,True
+AL-000205,2026-01-15 13:15:14,BLISTER-01,BATCH-0063,ALM_301,Compressed-air pressure low,Critical,True
+AL-000206,2026-01-15 17:19:56,BLISTER-01,BATCH-0064,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000207,2026-01-15 18:23:17,BLISTER-01,BATCH-0064,ALM_201,Product feeding interruption,Warning,True
+AL-000208,2026-01-15 18:25:40,BLISTER-01,BATCH-0064,ALM_201,Product feeding interruption,Warning,True
+AL-000209,2026-01-15 18:30:42,BLISTER-01,BATCH-0064,ALM_201,Product feeding interruption,Warning,True
+AL-000210,2026-01-15 18:37:35,BLISTER-01,BATCH-0064,ALM_201,Product feeding interruption,Warning,True
+AL-000211,2026-01-15 18:38:19,BLISTER-01,BATCH-0064,ALM_201,Product feeding interruption,Critical,True
+AL-000212,2026-01-16 00:07:42,BLISTER-01,BATCH-0065,ALM_401,Packaging material feed jam,Warning,True
+AL-000213,2026-01-16 00:12:57,BLISTER-01,BATCH-0065,ALM_401,Packaging material feed jam,Warning,True
+AL-000214,2026-01-16 00:13:39,BLISTER-01,BATCH-0065,ALM_401,Packaging material feed jam,Warning,True
+AL-000215,2026-01-16 00:17:24,BLISTER-01,BATCH-0065,ALM_401,Packaging material feed jam,Warning,True
+AL-000216,2026-01-16 00:20:40,BLISTER-01,BATCH-0065,ALM_401,Packaging material feed jam,Warning,True
+AL-000217,2026-01-16 00:22:49,BLISTER-01,BATCH-0065,ALM_401,Packaging material feed jam,Critical,True
+AL-000218,2026-01-16 11:34:38,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000219,2026-01-16 11:37:25,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000220,2026-01-16 11:38:00,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000221,2026-01-16 11:42:06,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000222,2026-01-16 11:45:45,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000223,2026-01-16 11:46:40,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000224,2026-01-16 11:47:45,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Warning,True
+AL-000225,2026-01-16 11:48:57,BLISTER-01,BATCH-0067,ALM_201,Product feeding interruption,Critical,True
+AL-000226,2026-01-16 17:44:52,BLISTER-01,BATCH-0069,ALM_301,Compressed-air pressure low,Warning,True
+AL-000227,2026-01-16 17:47:15,BLISTER-01,BATCH-0069,ALM_301,Compressed-air pressure low,Warning,True
+AL-000228,2026-01-16 17:50:34,BLISTER-01,BATCH-0069,ALM_301,Compressed-air pressure low,Warning,False
+AL-000229,2026-01-16 17:57:18,BLISTER-01,BATCH-0069,ALM_301,Compressed-air pressure low,Critical,True
+AL-000230,2026-01-17 03:25:52,BLISTER-01,BATCH-0070,ALM_703,Low material level warning,Warning,True
+AL-000231,2026-01-17 04:34:55,BLISTER-01,BATCH-0071,ALM_501,Registration sensor fault,Warning,True
+AL-000232,2026-01-17 04:36:44,BLISTER-01,BATCH-0071,ALM_501,Registration sensor fault,Warning,True
+AL-000233,2026-01-17 04:37:04,BLISTER-01,BATCH-0071,ALM_501,Registration sensor fault,Warning,True
+AL-000234,2026-01-17 04:48:20,BLISTER-01,BATCH-0071,ALM_501,Registration sensor fault,Critical,True
+AL-000235,2026-01-17 11:12:53,BLISTER-01,BATCH-0072,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000236,2026-01-17 14:37:35,BLISTER-01,BATCH-0072,ALM_301,Compressed-air pressure low,Warning,True
+AL-000237,2026-01-17 14:41:49,BLISTER-01,BATCH-0072,ALM_301,Compressed-air pressure low,Critical,True
+AL-000238,2026-01-17 15:49:35,BLISTER-01,BATCH-0073,ALM_301,Compressed-air pressure low,Warning,True
+AL-000239,2026-01-17 15:59:33,BLISTER-01,BATCH-0073,ALM_301,Compressed-air pressure low,Warning,True
+AL-000240,2026-01-17 16:01:51,BLISTER-01,BATCH-0073,ALM_301,Compressed-air pressure low,Critical,True
+AL-000241,2026-01-17 22:57:59,BLISTER-01,BATCH-0074,ALM_201,Product feeding interruption,Warning,True
+AL-000242,2026-01-17 23:05:10,BLISTER-01,BATCH-0074,ALM_201,Product feeding interruption,Warning,True
+AL-000243,2026-01-17 23:08:36,BLISTER-01,BATCH-0074,ALM_201,Product feeding interruption,Warning,True
+AL-000244,2026-01-17 23:10:15,BLISTER-01,BATCH-0074,ALM_201,Product feeding interruption,Warning,True
+AL-000245,2026-01-17 23:11:45,BLISTER-01,BATCH-0074,ALM_201,Product feeding interruption,Critical,True
+AL-000246,2026-01-18 00:28:47,BLISTER-01,BATCH-0074,ALM_501,Registration sensor fault,Warning,True
+AL-000247,2026-01-18 00:34:22,BLISTER-01,BATCH-0074,ALM_501,Registration sensor fault,Warning,True
+AL-000248,2026-01-18 00:35:39,BLISTER-01,BATCH-0074,ALM_501,Registration sensor fault,Warning,True
+AL-000249,2026-01-18 00:37:01,BLISTER-01,BATCH-0074,ALM_501,Registration sensor fault,Warning,True
+AL-000250,2026-01-18 00:41:47,BLISTER-01,BATCH-0074,ALM_501,Registration sensor fault,Critical,True
+AL-000251,2026-01-18 03:37:11,BLISTER-01,BATCH-0075,ALM_702,Brief sensor signal interruption,Warning,False
+AL-000252,2026-01-18 04:40:18,BLISTER-01,BATCH-0075,ALM_701,Guard door acknowledgement,Information,True
+AL-000253,2026-01-18 06:18:04,BLISTER-01,BATCH-0075,ALM_701,Guard door acknowledgement,Information,True
+AL-000254,2026-01-18 10:11:04,BLISTER-01,BATCH-0076,ALM_102,Sealing temperature deviation,Warning,True
+AL-000255,2026-01-18 10:13:57,BLISTER-01,BATCH-0076,ALM_102,Sealing temperature deviation,Warning,True
+AL-000256,2026-01-18 10:19:53,BLISTER-01,BATCH-0076,ALM_102,Sealing temperature deviation,Warning,True
+AL-000257,2026-01-18 10:26:03,BLISTER-01,BATCH-0076,ALM_102,Sealing temperature deviation,Critical,True
+AL-000258,2026-01-18 14:17:38,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Warning,True
+AL-000259,2026-01-18 14:20:34,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Warning,True
+AL-000260,2026-01-18 14:22:52,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Warning,True
+AL-000261,2026-01-18 14:25:05,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Warning,True
+AL-000262,2026-01-18 14:28:06,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Warning,True
+AL-000263,2026-01-18 14:30:41,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Warning,True
+AL-000264,2026-01-18 14:32:14,BLISTER-01,BATCH-0077,ALM_201,Product feeding interruption,Critical,True
+AL-000265,2026-01-18 18:46:45,BLISTER-01,BATCH-0077,ALM_102,Sealing temperature deviation,Warning,True
+AL-000266,2026-01-18 18:47:55,BLISTER-01,BATCH-0077,ALM_102,Sealing temperature deviation,Warning,True
+AL-000267,2026-01-18 18:49:34,BLISTER-01,BATCH-0077,ALM_102,Sealing temperature deviation,Warning,True
+AL-000268,2026-01-18 18:50:12,BLISTER-01,BATCH-0077,ALM_102,Sealing temperature deviation,Warning,True
+AL-000269,2026-01-18 18:59:28,BLISTER-01,BATCH-0077,ALM_102,Sealing temperature deviation,Critical,True
+AL-000270,2026-01-19 01:20:15,BLISTER-01,BATCH-0079,ALM_102,Sealing temperature deviation,Warning,True
+AL-000271,2026-01-19 01:22:34,BLISTER-01,BATCH-0079,ALM_102,Sealing temperature deviation,Warning,True
+AL-000272,2026-01-19 01:29:24,BLISTER-01,BATCH-0079,ALM_102,Sealing temperature deviation,Warning,True
+AL-000273,2026-01-19 01:30:37,BLISTER-01,BATCH-0079,ALM_102,Sealing temperature deviation,Warning,True
+AL-000274,2026-01-19 01:34:11,BLISTER-01,BATCH-0079,ALM_102,Sealing temperature deviation,Warning,True
+AL-000275,2026-01-19 01:35:57,BLISTER-01,BATCH-0079,ALM_102,Sealing temperature deviation,Critical,True
+AL-000276,2026-01-19 02:33:45,BLISTER-01,BATCH-0079,ALM_401,Packaging material feed jam,Warning,False
+AL-000277,2026-01-19 02:41:59,BLISTER-01,BATCH-0079,ALM_401,Packaging material feed jam,Warning,True
+AL-000278,2026-01-19 02:47:55,BLISTER-01,BATCH-0079,ALM_401,Packaging material feed jam,Critical,True
+AL-000279,2026-01-19 04:10:31,BLISTER-01,BATCH-0079,ALM_301,Compressed-air pressure low,Warning,True
+AL-000280,2026-01-19 04:22:17,BLISTER-01,BATCH-0079,ALM_301,Compressed-air pressure low,Warning,True
+AL-000281,2026-01-19 04:25:05,BLISTER-01,BATCH-0079,ALM_301,Compressed-air pressure low,Critical,True
+AL-000282,2026-01-19 08:39:29,BLISTER-01,BATCH-0080,ALM_401,Packaging material feed jam,Warning,True
+AL-000283,2026-01-19 08:41:05,BLISTER-01,BATCH-0080,ALM_401,Packaging material feed jam,Warning,True
+AL-000284,2026-01-19 08:43:52,BLISTER-01,BATCH-0080,ALM_401,Packaging material feed jam,Warning,True
+AL-000285,2026-01-19 08:44:28,BLISTER-01,BATCH-0080,ALM_401,Packaging material feed jam,Warning,True
+AL-000286,2026-01-19 08:46:46,BLISTER-01,BATCH-0080,ALM_401,Packaging material feed jam,Critical,True
+AL-000287,2026-01-19 10:02:51,BLISTER-01,BATCH-0080,ALM_501,Registration sensor fault,Warning,True
+AL-000288,2026-01-19 10:06:46,BLISTER-01,BATCH-0080,ALM_501,Registration sensor fault,Warning,True
+AL-000289,2026-01-19 10:09:45,BLISTER-01,BATCH-0080,ALM_501,Registration sensor fault,Warning,True
+AL-000290,2026-01-19 10:11:28,BLISTER-01,BATCH-0080,ALM_501,Registration sensor fault,Warning,True
+AL-000291,2026-01-19 10:13:09,BLISTER-01,BATCH-0080,ALM_501,Registration sensor fault,Critical,True
+AL-000292,2026-01-19 10:53:49,BLISTER-01,BATCH-0080,ALM_102,Sealing temperature deviation,Warning,True
+AL-000293,2026-01-19 11:00:19,BLISTER-01,BATCH-0080,ALM_102,Sealing temperature deviation,Warning,True
+AL-000294,2026-01-19 11:06:10,BLISTER-01,BATCH-0080,ALM_102,Sealing temperature deviation,Warning,True
+AL-000295,2026-01-19 11:08:37,BLISTER-01,BATCH-0080,ALM_102,Sealing temperature deviation,Critical,True
+AL-000296,2026-01-20 06:33:50,BLISTER-01,BATCH-0084,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000297,2026-01-20 14:37:06,BLISTER-01,BATCH-0085,ALM_102,Sealing temperature deviation,Warning,True
+AL-000298,2026-01-20 14:39:38,BLISTER-01,BATCH-0085,ALM_102,Sealing temperature deviation,Warning,True
+AL-000299,2026-01-20 14:42:54,BLISTER-01,BATCH-0085,ALM_102,Sealing temperature deviation,Warning,True
+AL-000300,2026-01-20 14:49:06,BLISTER-01,BATCH-0085,ALM_102,Sealing temperature deviation,Warning,True
+AL-000301,2026-01-20 14:52:15,BLISTER-01,BATCH-0085,ALM_102,Sealing temperature deviation,Critical,True
+AL-000302,2026-01-20 15:55:47,BLISTER-01,BATCH-0086,ALM_201,Product feeding interruption,Warning,True
+AL-000303,2026-01-20 15:56:57,BLISTER-01,BATCH-0086,ALM_201,Product feeding interruption,Warning,True
+AL-000304,2026-01-20 15:58:12,BLISTER-01,BATCH-0086,ALM_201,Product feeding interruption,Warning,True
+AL-000305,2026-01-20 16:00:19,BLISTER-01,BATCH-0086,ALM_201,Product feeding interruption,Warning,True
+AL-000306,2026-01-20 16:03:51,BLISTER-01,BATCH-0086,ALM_201,Product feeding interruption,Warning,True
+AL-000307,2026-01-20 16:08:52,BLISTER-01,BATCH-0086,ALM_201,Product feeding interruption,Critical,True
+AL-000308,2026-01-21 13:09:24,BLISTER-01,BATCH-0089,ALM_501,Registration sensor fault,Warning,True
+AL-000309,2026-01-21 13:11:17,BLISTER-01,BATCH-0089,ALM_501,Registration sensor fault,Warning,True
+AL-000310,2026-01-21 13:17:42,BLISTER-01,BATCH-0089,ALM_501,Registration sensor fault,Warning,True
+AL-000311,2026-01-21 13:20:35,BLISTER-01,BATCH-0089,ALM_501,Registration sensor fault,Warning,True
+AL-000312,2026-01-21 13:23:01,BLISTER-01,BATCH-0089,ALM_501,Registration sensor fault,Critical,True
+AL-000313,2026-01-21 14:13:00,BLISTER-01,BATCH-0090,ALM_401,Packaging material feed jam,Warning,True
+AL-000314,2026-01-21 14:15:25,BLISTER-01,BATCH-0090,ALM_401,Packaging material feed jam,Warning,True
+AL-000315,2026-01-21 14:21:09,BLISTER-01,BATCH-0090,ALM_401,Packaging material feed jam,Warning,True
+AL-000316,2026-01-21 14:26:52,BLISTER-01,BATCH-0090,ALM_401,Packaging material feed jam,Warning,True
+AL-000317,2026-01-21 14:27:04,BLISTER-01,BATCH-0090,ALM_401,Packaging material feed jam,Critical,True
+AL-000318,2026-01-21 15:54:16,BLISTER-01,BATCH-0090,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000319,2026-01-21 18:15:51,BLISTER-01,BATCH-0090,ALM_601,Drive motor overload,Warning,True
+AL-000320,2026-01-21 18:16:32,BLISTER-01,BATCH-0090,ALM_601,Drive motor overload,Critical,True
+AL-000321,2026-01-21 19:29:02,BLISTER-01,BATCH-0090,ALM_501,Registration sensor fault,Warning,True
+AL-000322,2026-01-21 19:31:05,BLISTER-01,BATCH-0091,ALM_501,Registration sensor fault,Warning,True
+AL-000323,2026-01-21 19:44:00,BLISTER-01,BATCH-0091,ALM_501,Registration sensor fault,Critical,True
+AL-000324,2026-01-22 00:51:58,BLISTER-01,BATCH-0091,ALM_701,Guard door acknowledgement,Information,True
+AL-000325,2026-01-22 09:41:28,BLISTER-01,BATCH-0093,ALM_102,Sealing temperature deviation,Warning,True
+AL-000326,2026-01-22 09:45:40,BLISTER-01,BATCH-0093,ALM_102,Sealing temperature deviation,Warning,True
+AL-000327,2026-01-22 09:50:08,BLISTER-01,BATCH-0093,ALM_102,Sealing temperature deviation,Warning,True
+AL-000328,2026-01-22 09:51:09,BLISTER-01,BATCH-0093,ALM_102,Sealing temperature deviation,Warning,True
+AL-000329,2026-01-22 09:53:33,BLISTER-01,BATCH-0093,ALM_102,Sealing temperature deviation,Critical,True
+AL-000330,2026-01-22 20:15:46,BLISTER-01,BATCH-0095,ALM_401,Packaging material feed jam,Warning,True
+AL-000331,2026-01-22 20:18:32,BLISTER-01,BATCH-0095,ALM_401,Packaging material feed jam,Warning,True
+AL-000332,2026-01-22 20:22:04,BLISTER-01,BATCH-0095,ALM_401,Packaging material feed jam,Warning,True
+AL-000333,2026-01-22 20:23:56,BLISTER-01,BATCH-0095,ALM_401,Packaging material feed jam,Critical,True
+AL-000334,2026-01-23 01:06:01,BLISTER-01,BATCH-0096,ALM_701,Guard door acknowledgement,Information,True
+AL-000335,2026-01-23 02:56:06,BLISTER-01,BATCH-0096,ALM_703,Low material level warning,Warning,True
+AL-000336,2026-01-23 09:21:45,BLISTER-01,BATCH-0097,ALM_102,Sealing temperature deviation,Warning,True
+AL-000337,2026-01-23 09:31:24,BLISTER-01,BATCH-0097,ALM_102,Sealing temperature deviation,Warning,True
+AL-000338,2026-01-23 09:33:39,BLISTER-01,BATCH-0097,ALM_102,Sealing temperature deviation,Warning,False
+AL-000339,2026-01-23 09:34:29,BLISTER-01,BATCH-0097,ALM_102,Sealing temperature deviation,Warning,True
+AL-000340,2026-01-23 09:36:30,BLISTER-01,BATCH-0097,ALM_102,Sealing temperature deviation,Critical,True
+AL-000341,2026-01-23 18:29:11,BLISTER-01,BATCH-0099,ALM_201,Product feeding interruption,Warning,True
+AL-000342,2026-01-23 18:30:34,BLISTER-01,BATCH-0099,ALM_201,Product feeding interruption,Warning,True
+AL-000343,2026-01-23 18:34:04,BLISTER-01,BATCH-0099,ALM_201,Product feeding interruption,Critical,True
+AL-000344,2026-01-23 23:07:04,BLISTER-01,BATCH-0100,ALM_701,Guard door acknowledgement,Information,True
+AL-000345,2026-01-24 00:24:57,BLISTER-01,BATCH-0100,ALM_501,Registration sensor fault,Warning,True
+AL-000346,2026-01-24 00:25:44,BLISTER-01,BATCH-0100,ALM_501,Registration sensor fault,Warning,True
+AL-000347,2026-01-24 00:26:13,BLISTER-01,BATCH-0100,ALM_501,Registration sensor fault,Warning,False
+AL-000348,2026-01-24 00:27:42,BLISTER-01,BATCH-0100,ALM_501,Registration sensor fault,Warning,True
+AL-000349,2026-01-24 00:29:41,BLISTER-01,BATCH-0100,ALM_501,Registration sensor fault,Warning,True
+AL-000350,2026-01-24 00:37:17,BLISTER-01,BATCH-0100,ALM_501,Registration sensor fault,Critical,True
+AL-000351,2026-01-24 02:21:52,BLISTER-01,BATCH-0100,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000352,2026-01-24 03:30:05,BLISTER-01,BATCH-0101,ALM_501,Registration sensor fault,Warning,True
+AL-000353,2026-01-24 03:31:46,BLISTER-01,BATCH-0101,ALM_501,Registration sensor fault,Warning,True
+AL-000354,2026-01-24 03:37:09,BLISTER-01,BATCH-0101,ALM_501,Registration sensor fault,Warning,True
+AL-000355,2026-01-24 03:39:09,BLISTER-01,BATCH-0101,ALM_501,Registration sensor fault,Warning,True
+AL-000356,2026-01-24 03:40:53,BLISTER-01,BATCH-0101,ALM_501,Registration sensor fault,Warning,True
+AL-000357,2026-01-24 03:41:09,BLISTER-01,BATCH-0101,ALM_501,Registration sensor fault,Critical,True
+AL-000358,2026-01-24 04:13:49,BLISTER-01,BATCH-0101,ALM_201,Product feeding interruption,Warning,True
+AL-000359,2026-01-24 04:24:43,BLISTER-01,BATCH-0101,ALM_201,Product feeding interruption,Warning,True
+AL-000360,2026-01-24 04:26:48,BLISTER-01,BATCH-0101,ALM_201,Product feeding interruption,Warning,True
+AL-000361,2026-01-24 04:27:37,BLISTER-01,BATCH-0101,ALM_201,Product feeding interruption,Warning,True
+AL-000362,2026-01-24 04:28:59,BLISTER-01,BATCH-0101,ALM_201,Product feeding interruption,Critical,True
+AL-000363,2026-01-24 07:07:02,BLISTER-01,BATCH-0101,ALM_703,Low material level warning,Warning,True
+AL-000364,2026-01-24 16:40:20,BLISTER-01,BATCH-0103,ALM_703,Low material level warning,Warning,True
+AL-000365,2026-01-24 18:52:41,BLISTER-01,BATCH-0103,ALM_102,Sealing temperature deviation,Warning,False
+AL-000366,2026-01-24 18:54:42,BLISTER-01,BATCH-0103,ALM_102,Sealing temperature deviation,Warning,True
+AL-000367,2026-01-24 18:55:53,BLISTER-01,BATCH-0103,ALM_102,Sealing temperature deviation,Warning,True
+AL-000368,2026-01-24 19:06:24,BLISTER-01,BATCH-0103,ALM_102,Sealing temperature deviation,Critical,True
+AL-000369,2026-01-25 00:26:49,BLISTER-01,BATCH-0104,ALM_701,Guard door acknowledgement,Information,True
+AL-000370,2026-01-25 06:54:30,BLISTER-01,BATCH-0106,ALM_301,Compressed-air pressure low,Warning,True
+AL-000371,2026-01-25 06:56:36,BLISTER-01,BATCH-0106,ALM_301,Compressed-air pressure low,Warning,True
+AL-000372,2026-01-25 07:00:52,BLISTER-01,BATCH-0106,ALM_301,Compressed-air pressure low,Warning,True
+AL-000373,2026-01-25 07:01:49,BLISTER-01,BATCH-0106,ALM_301,Compressed-air pressure low,Critical,True
+AL-000374,2026-01-25 09:44:14,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Warning,True
+AL-000375,2026-01-25 09:45:27,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Warning,True
+AL-000376,2026-01-25 09:46:34,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Warning,True
+AL-000377,2026-01-25 09:47:43,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Warning,True
+AL-000378,2026-01-25 09:48:27,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Warning,True
+AL-000379,2026-01-25 09:53:06,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Warning,True
+AL-000380,2026-01-25 09:57:18,BLISTER-01,BATCH-0106,ALM_102,Sealing temperature deviation,Critical,True
+AL-000381,2026-01-25 14:32:10,BLISTER-01,BATCH-0107,ALM_701,Guard door acknowledgement,Information,True
+AL-000382,2026-01-25 17:58:09,BLISTER-01,BATCH-0108,ALM_703,Low material level warning,Warning,True
+AL-000383,2026-01-26 00:36:14,BLISTER-01,BATCH-0109,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000384,2026-01-26 00:59:39,BLISTER-01,BATCH-0109,ALM_201,Product feeding interruption,Warning,True
+AL-000385,2026-01-26 01:06:25,BLISTER-01,BATCH-0109,ALM_201,Product feeding interruption,Warning,True
+AL-000386,2026-01-26 01:14:17,BLISTER-01,BATCH-0109,ALM_201,Product feeding interruption,Critical,True
+AL-000387,2026-01-26 08:20:02,BLISTER-01,BATCH-0110,ALM_201,Product feeding interruption,Warning,True
+AL-000388,2026-01-26 08:23:29,BLISTER-01,BATCH-0110,ALM_201,Product feeding interruption,Warning,True
+AL-000389,2026-01-26 08:27:09,BLISTER-01,BATCH-0110,ALM_201,Product feeding interruption,Warning,True
+AL-000390,2026-01-26 08:30:25,BLISTER-01,BATCH-0110,ALM_201,Product feeding interruption,Warning,True
+AL-000391,2026-01-26 08:31:20,BLISTER-01,BATCH-0110,ALM_201,Product feeding interruption,Warning,True
+AL-000392,2026-01-26 08:32:54,BLISTER-01,BATCH-0110,ALM_201,Product feeding interruption,Critical,True
+AL-000393,2026-01-26 10:21:43,BLISTER-01,BATCH-0110,ALM_601,Drive motor overload,Warning,True
+AL-000394,2026-01-26 10:24:39,BLISTER-01,BATCH-0110,ALM_601,Drive motor overload,Warning,True
+AL-000395,2026-01-26 10:25:00,BLISTER-01,BATCH-0110,ALM_601,Drive motor overload,Warning,True
+AL-000396,2026-01-26 10:31:10,BLISTER-01,BATCH-0111,ALM_601,Drive motor overload,Warning,True
+AL-000397,2026-01-26 10:32:19,BLISTER-01,BATCH-0111,ALM_601,Drive motor overload,Warning,True
+AL-000398,2026-01-26 10:35:14,BLISTER-01,BATCH-0111,ALM_601,Drive motor overload,Critical,True
+AL-000399,2026-01-26 12:45:05,BLISTER-01,BATCH-0111,ALM_703,Low material level warning,Warning,True
+AL-000400,2026-01-26 20:43:14,BLISTER-01,BATCH-0112,ALM_201,Product feeding interruption,Warning,True
+AL-000401,2026-01-26 20:46:44,BLISTER-01,BATCH-0112,ALM_201,Product feeding interruption,Warning,True
+AL-000402,2026-01-26 20:54:55,BLISTER-01,BATCH-0112,ALM_201,Product feeding interruption,Critical,True
+AL-000403,2026-01-26 23:04:17,BLISTER-01,BATCH-0113,ALM_703,Low material level warning,Warning,True
+AL-000404,2026-01-26 23:56:09,BLISTER-01,BATCH-0113,ALM_102,Sealing temperature deviation,Warning,True
+AL-000405,2026-01-26 23:58:00,BLISTER-01,BATCH-0113,ALM_102,Sealing temperature deviation,Warning,True
+AL-000406,2026-01-27 00:03:00,BLISTER-01,BATCH-0113,ALM_102,Sealing temperature deviation,Warning,True
+AL-000407,2026-01-27 00:10:06,BLISTER-01,BATCH-0113,ALM_102,Sealing temperature deviation,Critical,True
+AL-000408,2026-01-27 06:25:41,BLISTER-01,BATCH-0114,ALM_703,Low material level warning,Warning,True
+AL-000409,2026-01-27 13:19:38,BLISTER-01,BATCH-0115,ALM_702,Brief sensor signal interruption,Warning,True
+AL-000410,2026-01-27 23:25:44,BLISTER-01,BATCH-0117,ALM_201,Product feeding interruption,Warning,True
+AL-000411,2026-01-27 23:33:20,BLISTER-01,BATCH-0117,ALM_201,Product feeding interruption,Critical,True
+AL-000412,2026-01-28 04:50:27,BLISTER-01,BATCH-0118,ALM_102,Sealing temperature deviation,Warning,True
+AL-000413,2026-01-28 04:52:12,BLISTER-01,BATCH-0118,ALM_102,Sealing temperature deviation,Critical,True
+AL-000414,2026-01-28 10:24:38,BLISTER-01,BATCH-0119,ALM_201,Product feeding interruption,Warning,True
+AL-000415,2026-01-28 10:27:57,BLISTER-01,BATCH-0119,ALM_201,Product feeding interruption,Warning,True
+AL-000416,2026-01-28 10:30:48,BLISTER-01,BATCH-0119,ALM_201,Product feeding interruption,Critical,True
+AL-000417,2026-01-28 22:42:46,BLISTER-01,BATCH-0121,ALM_401,Packaging material feed jam,Warning,True
+AL-000418,2026-01-28 22:43:45,BLISTER-01,BATCH-0121,ALM_401,Packaging material feed jam,Warning,True
+AL-000419,2026-01-28 22:45:03,BLISTER-01,BATCH-0121,ALM_401,Packaging material feed jam,Warning,True
+AL-000420,2026-01-28 22:49:03,BLISTER-01,BATCH-0121,ALM_401,Packaging material feed jam,Warning,True
+AL-000421,2026-01-28 22:53:44,BLISTER-01,BATCH-0121,ALM_401,Packaging material feed jam,Warning,True
+AL-000422,2026-01-28 22:57:29,BLISTER-01,BATCH-0121,ALM_401,Packaging material feed jam,Critical,True
+AL-000423,2026-01-29 10:27:13,BLISTER-01,BATCH-0123,ALM_301,Compressed-air pressure low,Warning,True
+AL-000424,2026-01-29 10:36:34,BLISTER-01,BATCH-0123,ALM_301,Compressed-air pressure low,Warning,True
+AL-000425,2026-01-29 10:38:42,BLISTER-01,BATCH-0123,ALM_301,Compressed-air pressure low,Warning,True
+AL-000426,2026-01-29 10:40:43,BLISTER-01,BATCH-0124,ALM_301,Compressed-air pressure low,Critical,True
+AL-000427,2026-01-29 12:33:51,BLISTER-01,BATCH-0124,ALM_601,Drive motor overload,Warning,True
+AL-000428,2026-01-29 12:34:09,BLISTER-01,BATCH-0124,ALM_601,Drive motor overload,Warning,True
+AL-000429,2026-01-29 12:36:59,BLISTER-01,BATCH-0124,ALM_601,Drive motor overload,Warning,True
+AL-000430,2026-01-29 12:41:16,BLISTER-01,BATCH-0124,ALM_601,Drive motor overload,Warning,True
+AL-000431,2026-01-29 12:45:24,BLISTER-01,BATCH-0124,ALM_601,Drive motor overload,Warning,True
+AL-000432,2026-01-29 12:48:09,BLISTER-01,BATCH-0124,ALM_601,Drive motor overload,Critical,True
+AL-000433,2026-01-29 16:59:53,BLISTER-01,BATCH-0125,ALM_703,Low material level warning,Warning,True
+AL-000434,2026-01-29 22:05:58,BLISTER-01,BATCH-0126,ALM_102,Sealing temperature deviation,Warning,False
+AL-000435,2026-01-29 22:20:49,BLISTER-01,BATCH-0126,ALM_102,Sealing temperature deviation,Critical,True
+AL-000436,2026-01-29 23:01:21,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Warning,True
+AL-000437,2026-01-29 23:03:02,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Warning,True
+AL-000438,2026-01-29 23:06:44,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Warning,True
+AL-000439,2026-01-29 23:07:41,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Warning,True
+AL-000440,2026-01-29 23:08:06,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Warning,True
+AL-000441,2026-01-29 23:12:11,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Warning,True
+AL-000442,2026-01-29 23:16:25,BLISTER-01,BATCH-0126,ALM_201,Product feeding interruption,Critical,True
+AL-000443,2026-01-30 05:49:22,BLISTER-01,BATCH-0127,ALM_702,Brief sensor signal interruption,Warning,True

@@ -3,86 +3,122 @@
 
 **Turning Industrial Data into Engineering Intelligence.**
 
-## About the Project
+## About the project
 
-ProcessIQ is an Industrial Data Science and Process Engineering project focused on improving manufacturing efficiency through predictive analytics, machine learning and process optimisation.
+ProcessIQ is an Industrial Data Science and Process Engineering portfolio project focused on predictive downtime analytics and Overall Equipment Effectiveness (OEE) optimisation in pharmaceutical blister packaging.
 
-The initial application focuses on pharmaceutical blister packaging, simulating a production environment targeting 100,000 blisters per batch.
+The initial case study simulates a packaging operation targeting 100,000 blisters per batch. It combines HMI-style alarm history, machine telemetry, downtime events and batch production records to explore how industrial data can support earlier fault detection and better operational decisions.
 
-The project integrates HMI alarm history, machine operating parameters, Python analytics, predictive modelling and Power BI to identify equipment inefficiencies and anticipate potential downtime.
+> **Data disclaimer:** All included plant data is synthetic. Machine speeds, process readings, alarm patterns, batch targets and model results are illustrative assumptions—not validated equipment specifications or real pharmaceutical production results.
 
-## Project Objectives
+## Objectives
 
-- Analyse HMI alarms and identify recurring equipment faults.
-- Investigate machine operating conditions and process instability.
-- Predict potential equipment downtime using Machine Learning.
-- Calculate and monitor Overall Equipment Effectiveness (OEE).
-- Develop interactive manufacturing dashboards.
-- Support data-driven maintenance and process optimisation.
+- Analyse HMI alarm history and recurring alarm patterns.
+- Explore relationships between operating signals and unplanned downtime.
+- Engineer time-aware features using only information available at prediction time.
+- Estimate whether an unplanned downtime event will start within the next 15 minutes.
+- Calculate illustrative OEE and communicate manufacturing performance.
+- Develop a foundation for a Power BI manufacturing dashboard.
 
-## Industrial Case Study
+## Simulated case study
 
-| Parameter | Specification |
+| Parameter | Initial assumption |
 |---|---|
-| Industry | Pharmaceutical |
-| Process | Blister Packaging |
-| Equipment | Blister Packaging Machine |
-| Batch Target | 100,000 blisters |
-| Ideal Speed | 300 blisters/minute |
-| Data Sampling | 1-minute intervals |
-| Prediction Horizon | 15 minutes |
-| Dataset | Synthetic |
+| Industry | Pharmaceutical manufacturing |
+| Process | Blister packaging |
+| Equipment ID | BLISTER-01 |
+| Batch target | 100,000 blisters |
+| Nominal speed | 300 blisters/minute |
+| Sampling interval | 1 minute |
+| Simulation period | 30 days |
+| Prediction horizon | Next 15 minutes |
 
-## Technology Stack
+These assumptions are for the synthetic portfolio case study only.
 
-- Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Scikit-learn
-- Random Forest
-- XGBoost
-- Power BI
-- Jupyter Notebook
+## Data included
 
-## Predictive Analytics
+### `data/raw/`
+- `machine_telemetry.csv` — minute-level machine state and operating signals.
+- `hmi_alarm_history.csv` — event-level alarm records.
+- `downtime_events.csv` — simulated unplanned downtime events and causes.
+- `production_batches.csv` — batch targets and simulated output.
 
-The main objective is to develop a machine learning model that predicts whether an unplanned equipment stoppage will occur within the next 15 minutes.
+### `data/processed/`
+- `predictive_features.csv` — engineered features and 15-minute target label.
+- `batch_oee.csv` — illustrative batch-level OEE calculations.
 
-The model investigates alarm frequency, sealing temperature, air pressure, machine speed, reject rates and microstop patterns.
+## Technology
 
-## OEE Optimisation
+Python, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter Notebook and Power BI (dashboard development planned).
 
-ProcessIQ evaluates:
+## Repository structure
 
-- Availability
-- Performance
-- Quality
+```text
+ProcessIQ/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── notebooks/
+├── src/
+├── models/
+├── reports/
+├── dashboard/
+├── requirements.txt
+└── README.md
+```
+
+## Run the starter pipeline
+
+Python 3.10+ is recommended.
+
+```bash
+python -m venv .venv
+# Windows PowerShell:
+.venv\Scripts\Activate.ps1
+# macOS/Linux:
+source .venv/bin/activate
+
+pip install -r requirements.txt
+python src/feature_engineering.py
+python src/train_model.py
+python src/oee_calculation.py
+```
+
+Run commands from the repository root. The included CSV data is already generated; the `data_generation.py` file is a placeholder for future enhancements to the synthetic data generator.
+
+## Predictive modelling approach
+
+The baseline model uses a chronological train/test split. At each eligible minute, the target is positive when an unplanned downtime event starts during the following 1–15 minutes. Features are backward-looking rolling statistics and alarm counts.
+
+The initial Random Forest metrics are recorded in `reports/model_evaluation/metrics.json`. Because the dataset is synthetic and contains deliberately simulated precursor patterns, these results must not be represented as expected real-world performance. Further work should test across separate time periods, batches and simulated failure scenarios, and assess false alerts per shift, precision, recall, PR-AUC and warning lead time.
+
+## OEE considerations
+
+OEE is calculated as:
 
 **OEE = Availability × Performance × Quality**
 
-## Development Roadmap
+The included calculation is illustrative. A real site implementation must agree on planned production time, ideal cycle time, minor-stop treatment, quality counts and downtime classification with Production, Engineering and Quality.
 
-- [x] Synthetic manufacturing dataset.
-- [x] HMI alarm history generation.
-- [x] Machine telemetry generation.
-- [x] Predictive feature engineering.
-- [x] Initial Random Forest model.
-- [x] Initial OEE calculations.
-- [ ] Advanced alarm analytics.
-- [ ] Root cause analysis.
-- [ ] Predictive model optimisation.
-- [ ] Power BI dashboard.
-- [ ] Model validation.
-- [ ] Manufacturing improvement business case.
+## Development roadmap
 
-## Project Vision
+- [x] Generate synthetic HMI alarm, telemetry, downtime and batch datasets.
+- [x] Engineer initial time-window features and 15-minute labels.
+- [x] Train and evaluate a baseline Random Forest model.
+- [x] Produce illustrative batch OEE calculations.
+- [ ] Perform alarm Pareto and alarm-sequence analysis.
+- [ ] Expand the case study to forming, feeding, sealing, inspection and cutting stations.
+- [ ] Compare Random Forest, XGBoost and simpler baselines.
+- [ ] Evaluate alert thresholds and false-alert burden.
+- [ ] Build the Power BI dashboard.
+- [ ] Document an operational validation and GMP impact assessment.
+
+## GMP, data integrity and safety
+
+This repository is a portfolio prototype and is not validated for use in a GMP environment. Any real deployment would require site approval, appropriate data integrity and cybersecurity controls, risk assessment, documented change control and validation. The model is decision support only; it must not control equipment, alter validated process settings or release product.
+
+## Project vision
 
 To demonstrate how Chemical Engineering, Process Engineering and Data Science can work together to transform industrial data into actionable engineering intelligence.
 
-## Data Disclaimer
-
-The initial datasets are synthetic and intended for portfolio development. Model results are based on simulated data and do not represent validated industrial performance.
-
-Any pharmaceutical manufacturing implementation would require appropriate GMP, data integrity, cybersecurity and validation controls.
-
-**ProcessIQ – Where Process Engineering Meets Data Intelligence.**
+**ProcessIQ — Where Process Engineering Meets Data Intelligence.**
